@@ -1,0 +1,10 @@
+{
+  "metadata": {
+    "title": "Next.js + Tailwind + i18n Template",
+    "description": "A starter template with Next.js, Tailwind CSS, and next-intl."
+  },
+  "home": {
+    "title": "Welcome",
+    "description": "This is the main content."
+  }
+}
